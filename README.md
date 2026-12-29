@@ -15,6 +15,18 @@
 </details>
 
 
+<table>
+<tr><td colspan="5" align="center"><strong>APPLICATION FLIGHT DECK / LIVE REPOSITORY PULSE</strong><br><sub>Project-level counters and activity, not account-wide profile totals.</sub></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/iron-man/stargazers"><img src="https://img.shields.io/github/stars/NJ108-cell/iron-man?style=for-the-badge&amp;color=EF4444&amp;logo=github&amp;logoColor=white" alt="iron-man Stars"></a> <a href="https://github.com/NJ108-cell/iron-man/network/members"><img src="https://img.shields.io/github/forks/NJ108-cell/iron-man?style=for-the-badge&amp;color=EF4444&amp;logo=github&amp;logoColor=white" alt="iron-man Forks"></a> <a href="https://github.com/NJ108-cell/iron-man/issues"><img src="https://img.shields.io/github/issues/NJ108-cell/iron-man?style=for-the-badge&amp;color=EF4444&amp;logo=github&amp;logoColor=white" alt="iron-man Issues"></a> <a href="https://github.com/NJ108-cell/iron-man/graphs/contributors"><img src="https://img.shields.io/github/contributors/NJ108-cell/iron-man?style=for-the-badge&amp;color=EF4444&amp;logo=github&amp;logoColor=white" alt="iron-man Contributors"></a> <a href="https://github.com/NJ108-cell/iron-man/pulse"><img src="https://img.shields.io/github/commit-activity/m/NJ108-cell/iron-man?style=for-the-badge&amp;color=EF4444&amp;logo=github&amp;logoColor=white" alt="iron-man Monthly commits"></a></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/iron-man/pulse">Activity timeline</a> · <a href="https://github.com/NJ108-cell/iron-man/graphs/languages">Language mix</a> · <a href="https://github.com/NJ108-cell/iron-man/graphs/contributors">Contributor graph</a> · <a href="https://github.com/NJ108-cell/iron-man/issues">Issue tracker</a></td></tr>
+</table>
+
+<details><summary>Explore the live project dashboard</summary>
+
+[Repository overview](https://github.com/NJ108-cell/iron-man) · [Commit history](https://github.com/NJ108-cell/iron-man/commits) · [Release history](https://github.com/NJ108-cell/iron-man/releases)
+
+</details>
+
 ## Overview
 
 This repository is a web application bootstrapped with Next.js.  
