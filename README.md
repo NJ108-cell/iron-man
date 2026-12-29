@@ -4,7 +4,16 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/iron-man) · [Issues](https://github.com/NJ108-cell/iron-man/issues) · [Commits](https://github.com/NJ108-cell/iron-man/commits/main) · [Releases](https://github.com/NJ108-cell/iron-man/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<div align="center"><strong>IRON MAN / ENGINEERING FLIGHT DECK</strong><br><sub>A Next.js application presented as a focused, cinematic project surface.</sub></div>
+
+<table><tr><td align="center"><code>INTERFACE</code></td><td align="center">/</td><td align="center"><code>APPLICATION</code></td><td align="center">/</td><td align="center"><code>DEPLOYMENT</code></td></tr></table>
+
+<details><summary>Open the flight-deck links</summary>
+
+[Getting started](#getting-started) · [Learn more](#learn-more) · [Deploy](#deploy-on-vercel)
+
+</details>
+
 
 ## Overview
 
