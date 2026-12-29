@@ -1,4 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Iron Man Next.js Application
+
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/iron-man?style=flat-square)](https://github.com/NJ108-cell/iron-man/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/iron-man?style=flat-square&branch=main)](https://github.com/NJ108-cell/iron-man/commits/main) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/iron-man?style=flat-square)](https://github.com/NJ108-cell/iron-man)
+
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/iron-man) · [Issues](https://github.com/NJ108-cell/iron-man/issues) · [Commits](https://github.com/NJ108-cell/iron-man/commits/main) · [Releases](https://github.com/NJ108-cell/iron-man/releases)
+
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+
+## Overview
+
+This repository is a web application bootstrapped with Next.js.  
+It uses the App Router structure and supports the standard local development and production build workflow.  
+The application-specific experience can be explored from its Next.js pages and components.  
+
+## Features
+
+- Run a local Next.js development server.
+- Build and serve the application for production.
+- Deploy the app using the documented hosting options.
+
+## Technology stack
+
+- **Languages / implementation:** CSS, JavaScript, TypeScript.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Install the project dependencies, then run the documented Next.js development command.
+
+## Usage
+
+Use the project-specific commands and workflows documented below.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## Getting Started
 
